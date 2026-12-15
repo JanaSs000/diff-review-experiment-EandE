@@ -1,0 +1,5 @@
+rule,tasks_unified,tasks_side-by-side
+Time below minimum (accidental click): removed from accuracy and time,0,8
+Tab switch or window blur: removed from time,19,17
+Time above cap: removed from time,5,6
+Wrong answer: removed from primary time analysis,10,19

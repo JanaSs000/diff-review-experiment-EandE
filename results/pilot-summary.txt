@@ -1,0 +1,7 @@
+Pilot participants: 5 (code, text)
+Median relative time per position: 1: 1.96, 2: 0.78, 3: 1.34, 4: 1.65, 5: 1.31, 6: 1.55, 7: 2.16, 8: 1.53, 9: 2.06, 10: 0.89, 11: 1.22, 12: 1.10, 13: 1.03, 14: 0.70, 15: 1.36, 16: 0.99, 17: 0.72, 18: 0.91, 19: 0.90, 20: 1.02, 21: 0.70, 22: 0.81
+Times level off after position 11; practice count set to 6 (between 2 and 6).
+Median time of correct measured answers: 16.7 s; time cap = 55 s.
+Pilot accuracy by layout (%): side-by-side 85, unified 97
+If accuracy is near 100% in both layouts, make the unintended changes subtler (ceiling effect).
+Next: set PRACTICE_COUNT = 6 in app/config.js and time_cap_s = 55 in analysis/settings.json.

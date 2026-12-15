@@ -1,0 +1,16 @@
+{
+  "_comment": "Cleaning rules. time_cap_s and the practice count were fixed from the 11 Dec pilot (results/pilot-summary.txt); do not change them after data collection starts.",
+  "time_cap_s": 55,
+  "min_time_s": 1.0,
+  "alpha": 0.05,
+  "study_version": "3.0",
+  "pilot_study_versions": [
+    "2.0",
+    "3.0"
+  ],
+  "careless_median_s": 3.0,
+  "sensitivity_exclude": {
+    "_comment": "Added on 15 Dec, after data collection: participants left out of the sensitivity tests (results/table3b-tests-sensitivity.csv) only; the main tests keep them.",
+    "P-JWWJDB": "Part 2 timing failed (Firefox): 7 of 8 side-by-side times were under 1 s although the tasks started 10-80 s apart, so the clock started late"
+  }
+}

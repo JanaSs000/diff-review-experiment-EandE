@@ -1,0 +1,10 @@
+scope,analysis,n_pairs,unit,mean_unified,mean_side_by_side,mean_difference_sbs_minus_unified,difference_95ci,t,df,p_t_test,cohens_dz,shapiro_p_differences,wilcoxon_W,p_wilcoxon,reject_H0_at_alpha
+both tracks,H1 accuracy,16,percentage points,92,89,-3,"[-13, 6]",-0.76,15,0.461,-0.19,0.281,36.00,0.490,no
+both tracks,H2 time (correct answers),14,s,17.6,17.4,-0.2,"[-3.6, 3.2]",-0.13,13,0.896,-0.04,0.207,46.00,0.715,no
+both tracks,Sensitivity: time (all answers),14,s,17.9,17.7,-0.2,"[-4.0, 3.6]",-0.12,13,0.908,-0.03,0.358,44.00,0.626,no
+code,H1 accuracy (exploratory),10,percentage points,92,91,-2,"[-13, 10]",-0.33,9,0.752,-0.10,0.752,12.00,0.726,no
+code,H2 time (correct answers) (exploratory),8,s,15.8,14.9,-0.9,"[-4.8, 3.0]",-0.54,7,0.604,-0.19,0.552,16.00,0.844,no
+code,Sensitivity: time (all answers) (exploratory),8,s,16.1,15.5,-0.7,"[-5.6, 4.3]",-0.32,7,0.757,-0.11,0.825,15.00,0.742,no
+text,H1 accuracy (exploratory),6,percentage points,92,85,-6,"[-29, 17]",-0.70,5,0.518,-0.28,0.505,7.50,0.562,no
+text,H2 time (correct answers) (exploratory),6,s,20.1,20.8,0.7,"[-7.3, 8.7]",0.22,5,0.833,0.09,0.209,10.00,1.000,no
+text,Sensitivity: time (all answers) (exploratory),6,s,20.3,20.7,0.4,"[-7.8, 8.6]",0.13,5,0.901,0.05,0.217,8.00,0.688,no
