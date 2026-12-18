@@ -18,7 +18,7 @@ const CONFIG = {
 
   // Google Apps Script web-app URL that collects results in a Google Sheet (see tools/google-apps-script.gs).
   // Leave empty to use server.py instead (or, when opened as a file, a CSV download).
-  RESULTS_URL: "https://script.google.com/macros/s/AKfycbwWFN7bvI7cIDsUJr9jm5e6GI_Qr5DTm7M2B2gJAiwWULL378r4CHMrKgWxfrH7da_6/exec",
+  RESULTS_URL: "https://script.google.com/macros/s/AKfycbwq62i_HLS4Sb7pq0slk8RAmYhveCSZIxCGffTodmgBA7ttz28AZsIilqHnLACM8NTV/exec",
 
   // Shown on the last page if saving online fails: where participants send their CSV file.
   SUBMIT_INSTRUCTIONS: "Please send the downloaded file to the experimenter (by email or the chat you received the link in).",

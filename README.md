@@ -13,6 +13,8 @@ Experimentation & Evaluation 2026, Assignment 2. The report is submitted separat
 | H1 accuracy | 17 | 93% | 84% | −9 pp [−24, 6] | 0.218 |
 | H2 time, correct answers | 14 | 17.6 s | 17.4 s | −0.2 s [−3.6, 3.2] | 0.896 |
 
+Most of the −9 pp accuracy difference comes from two unreliable sessions (see [Analysis](#analysis)). Without them, the difference is −2 pp [−11, 8] (p = 0.709, 15 pairs) and the time difference is +0.4 s [−3.0, 3.8] (p = 0.792, 13 pairs). With 17 pairs, the study can reliably detect only large effects, so the results are inconclusive rather than evidence of no difference.
+
 Full tables are in `results/`, figures in `analysis/figures/`. All of them can be regenerated from the data with the commands below.
 
 ## Repository contents
@@ -175,7 +177,14 @@ Cleaning rules, fixed before data collection (`analysis/settings.json`):
 
 Per participant and layout the script computes accuracy (%) and the median response time (s) of valid correct answers, then compares the layouts with paired t-tests (two-sided, α = 0.05), with the Wilcoxon signed-rank test as a check. Tests per track are exploratory.
 
-**Sensitivity analysis added after data collection (15 Dec).** For one participant (P-JWWJDB, Firefox), the timing failed in part 2: 7 of the 8 side-by-side times were under 1 s, although the `started_at` times show that most of the tasks were 10–80 s apart. The clock starts only once the task has been drawn on screen, and in this session that was delayed by several seconds, so the clock started late. Under the rules above, those 7 tasks count as accidental clicks, and this participant's side-by-side accuracy rests on a single task. The main tests keep the participant, as the fixed rules require. `results/table3b-tests-sensitivity.csv` repeats the tests without the participants listed under `sensitivity_exclude` in `analysis/settings.json`, with the reason for each.
+**Sensitivity analysis added after data collection (15 and 16 Dec).** Two sessions are unreliable in ways the fixed rules do not catch:
+
+- **P-JWWJDB (Firefox): timing failed in part 2.** 7 of the 8 side-by-side times were under 1 s, although the `started_at` times show that most of the tasks were 10–80 s apart. In addition, the second side-by-side task has an earlier `started_at` than the first, which no other session shows. The cause is unknown. Under the rules above, those 7 tasks count as accidental clicks, so this participant's side-by-side accuracy (0%) rests on a single task.
+- **P-RKXQVY (Safari): guessing in part 1.** The last 4 side-by-side tasks took 0.8–1.3 s each and started about 1 s apart; in part 2 (unified), every task took 12.7–14.8 s. Only one of the 4 fell under the 1 s rule, so the other 3 stay in, and they give this participant the lowest side-by-side median time (5.5 s).
+
+The main tests keep both participants, as the fixed rules require. `results/table3b-tests-sensitivity.csv` repeats the tests without the participants listed under `sensitivity_exclude` in `analysis/settings.json`, with the reason for each. Without them, the accuracy difference shrinks from −9 pp to −2 pp [−11, 8] (p = 0.709), and the time difference changes from −0.2 s to +0.4 s [−3.0, 3.8] (p = 0.792).
+
+**Participants without time data.** P-5AXURH (Safari) and P-YPYBFD (Chrome) lost window focus once on every one of their 16 tasks, usually for 3–10 s, so every task counts as interrupted and is removed from the time analysis. The focus tracking works as intended in the other sessions, so this is most likely how these two worked (for example with another window open), not a recording fault. Their accuracy is kept. Together with P-JWWJDB, who has no valid correct side-by-side time, this is why H2 has 14 pairs instead of 17.
 
 | File | Content |
 | --- | --- |

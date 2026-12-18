@@ -10,7 +10,8 @@
   ],
   "careless_median_s": 3.0,
   "sensitivity_exclude": {
-    "_comment": "Added on 15 Dec, after data collection: participants left out of the sensitivity tests (results/table3b-tests-sensitivity.csv) only; the main tests keep them.",
-    "P-JWWJDB": "Part 2 timing failed (Firefox): 7 of 8 side-by-side times were under 1 s although the tasks started 10-80 s apart, so the clock started late"
+    "_comment": "Decided after data collection (P-JWWJDB on 15 Dec, P-RKXQVY on 16 Dec): participants left out of the sensitivity tests (results/table3b-tests-sensitivity.csv) only; the main tests keep them.",
+    "P-JWWJDB": "Part 2 timing failed (Firefox): 7 of 8 side-by-side times were under 1 s although most tasks started 10-80 s apart, and one task's start time is earlier than the previous task's; cause unknown",
+    "P-RKXQVY": "Guessed in part 1 (side-by-side): the last 4 tasks took 0.8-1.3 s each and started about 1 s apart, against about 14 s per task in part 2; only one fell under the 1 s rule"
   }
 }
